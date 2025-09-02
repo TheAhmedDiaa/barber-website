@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" itemscope itemtype="https://schema.org/HairSalon">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Modern Barber - Premium barber shop offering professional haircuts, beard trims, and grooming services. Book your appointment online today for a premium grooming experience.">
+    <meta name="keywords" content="barber shop, men's haircut, beard trim, shaving, grooming, barber near me, professional barber">
+    <meta name="author" content="The Modern Barber">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1a1a1a">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://themodernbarber.com/">
+    <meta property="og:title" content="The Modern Barber | Premium Grooming Experience">
+    <meta property="og:description" content="Professional barber shop offering premium haircuts and grooming services. Book your appointment today.">
+    <meta property="og:image" content="https://themodernbarber.com/assets/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://themodernbarber.com/">
+    <meta property="twitter:title" content="The Modern Barber | Premium Grooming Experience">
+    <meta property="twitter:description" content="Professional barber shop offering premium haircuts and grooming services. Book your appointment today.">
+    <meta property="twitter:image" content="https://themodernbarber.com/assets/images/og-image.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://themodernbarber.com/" />
+    
+    <title>The Modern Barber | Premium Barber Shop & Grooming Services</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" as="style" onload="this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" as="style" onload="this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/styles.css">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </noscript>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a href="/" class="logo" aria-label="The Modern Barber - Home">
+                <img src="assets/logo.png" alt="The Modern Barber Logo" width="180">
+            </a>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="hamburger-box">
+                    <span class="hamburger-inner"></span>
+                </span>
+                <span class="sr-only">Menu</span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" aria-current="page">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#barbers" class="nav-link">Our Barbers</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#book" class="btn btn-primary" aria-label="Book an appointment">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero" role="banner" itemscope itemtype="http://schema.org/LocalBusiness">
+        <div class="container">
+            <div itemprop="name" style="display: none;">The Modern Barber</div>
+            <h1>Precision Cuts. Classic Style.</h1>
+            <p class="lead">Experience the art of traditional barbering with a modern twist</p>
+            <div class="cta-wrapper">
+                <a href="#book" class="btn btn-primary btn-large" aria-label="Book your appointment online">Book Your Appointment</a>
+            </div>
+            <div class="business-info" style="display: none;" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+                <span itemprop="streetAddress">123 Barber Street</span>,
+                <span itemprop="addressLocality">City</span>,
+                <span itemprop="addressRegion">State</span>
+                <span itemprop="postalCode">12345</span>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <!-- Structured Data -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "BarberShop",
+            "name": "The Modern Barber",
+            "image": "https://themodernbarber.com/assets/images/og-image.jpg",
+            "description": "Premium barber shop offering professional haircuts, beard trims, and grooming services",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "123 Barber Street",
+                "addressLocality": "City",
+                "addressRegion": "State",
+                "postalCode": "12345",
+                "addressCountry": "US"
+            },
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": "40.7128",
+                "longitude": "-74.0060"
+            },
+            "telephone": "+1555123456",
+            "openingHoursSpecification": [{
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                ],
+                "opens": "09:00",
+                "closes": "19:00"
+            }, {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Saturday"
+                ],
+                "opens": "09:00",
+                "closes": "17:00"
+            }, {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Sunday"
+                ],
+                "opens": "10:00",
+                "closes": "16:00"
+            }],
+            "priceRange": "$$",
+            "url": "https://themodernbarber.com"
+        }
+        </script>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="section" itemscope itemtype="http://schema.org/ItemList">
+        <div class="container">
+            <h2 class="section-title">Our <span itemprop="name">Services</span></h2>
+            <meta itemprop="description" content="Professional barber services including haircuts, beard trims, and grooming treatments">
+            <div class="services-grid">
+                <!-- Services will be populated by JavaScript -->
+            </div>
+            <!-- Services Structured Data -->
+            <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                "itemListElement": [
+                    {
+                        "@type": "Service",
+                        "serviceType": "Haircut",
+                        "provider": {
+                            "@type": "BarberShop",
+                            "name": "The Modern Barber"
+                        },
+                        "description": "Professional haircut with clipper and scissor work, including a hot towel treatment.",
+                        "offers": {
+                            "@type": "Offer",
+                            "price": "35",
+                            "priceCurrency": "USD"
+                        }
+                    },
+                    {
+                        "@type": "Service",
+                        "serviceType": "Beard Trim",
+                        "provider": {
+                            "@type": "BarberShop",
+                            "name": "The Modern Barber"
+                        },
+                        "description": "Precise beard shaping and trimming to maintain your desired look.",
+                        "offers": {
+                            "@type": "Offer",
+                            "price": "20",
+                            "priceCurrency": "USD"
+                        }
+                    },
+                    {
+                        "@type": "Service",
+                        "serviceType": "Hot Towel Shave",
+                        "provider": {
+                            "@type": "BarberShop",
+                            "name": "The Modern Barber"
+                        },
+                        "description": "Traditional hot towel shave with premium shaving cream and aftershave.",
+                        "offers": {
+                            "@type": "Offer",
+                            "price": "30",
+                            "priceCurrency": "USD"
+                        }
+                    }
+                ]
+            }
+            </script>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section bg-light" itemscope itemtype="http://schema.org/ImageGallery">
+        <div class="container">
+            <h2 class="section-title">Our <span itemprop="name">Work</span></h2>
+            <meta itemprop="description" content="Gallery of our professional barbering work and transformations">
+            <div class="gallery-grid">
+                <!-- Gallery items will be populated by JavaScript -->
+            </div>
+            <!-- Gallery Structured Data -->
+            <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ImageGallery",
+                "name": "Our Work Gallery",
+                "description": "Professional barbering work and transformations at The Modern Barber",
+                "image": [
+                    {
+                        "@type": "ImageObject",
+                        "contentUrl": "https://themodernbarber.com/assets/images/gallery1.jpg",
+                        "name": "Haircut Transformation",
+                        "description": "Before and after of a classic scissor cut",
+                        "representativeOfPage": false
+                    },
+                    {
+                        "@type": "ImageObject",
+                        "contentUrl": "https://themodernbarber.com/assets/images/gallery2.jpg",
+                        "name": "Beard Grooming",
+                        "description": "Professional beard trim and shaping",
+                        "representativeOfPage": false
+                    },
+                    {
+                        "@type": "ImageObject",
+                        "contentUrl": "https://themodernbarber.com/assets/images/gallery3.jpg",
+                        "name": "Hot Towel Shave",
+                        "description": "Traditional straight razor shave with hot towel",
+                        "representativeOfPage": false
+                    }
+                ]
+            }
+            </script>
+        </div>
+    </section>
+
+    <!-- Barbers Section -->
+    <section id="barbers" class="section" itemscope itemtype="http://schema.org/ItemList">
+        <div class="container">
+            <h2 class="section-title">Meet Our <span itemprop="name">Professional Barbers</span></h2>
+            <meta itemprop="description" content="Meet our team of skilled and experienced barbers at The Modern Barber">
+            <div class="barbers-grid">
+                <!-- Barbers will be populated by JavaScript -->
+            </div>
+            <!-- Barbers Structured Data -->
+            <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                "itemListElement": [
+                    {
+                        "@type": "Person",
+                        "name": "James Wilson",
+                        "jobTitle": "Master Barber",
+                        "image": "https://themodernbarber.com/assets/images/barber1.jpg",
+                        "description": "With over 15 years of experience, James specializes in classic and modern haircuts.",
+                        "memberOf": {
+                            "@type": "Organization",
+                            "name": "The Modern Barber"
+                        },
+                        "sameAs": [
+                            "https://instagram.com/jameswilson",
+                            "https://twitter.com/jameswilson"
+                        ]
+                    },
+                    {
+                        "@type": "Person",
+                        "name": "Michael Chen",
+                        "jobTitle": "Beard Specialist",
+                        "image": "https://themodernbarber.com/assets/images/barber2.jpg",
+                        "description": "Michael is our beard grooming expert with a keen eye for detail and precision.",
+                        "memberOf": {
+                            "@type": "Organization",
+                            "name": "The Modern Barber"
+                        },
+                        "sameAs": [
+                            "https://instagram.com/michaelchen",
+                            "https://twitter.com/michaelchen"
+                        ]
+                    },
+                    {
+                        "@type": "Person",
+                        "name": "David Rodriguez",
+                        "jobTitle": "Master Stylist",
+                        "image": "https://themodernbarber.com/assets/images/barber3.jpg",
+                        "description": "David brings creativity and passion to every cut, specializing in modern styles.",
+                        "memberOf": {
+                            "@type": "Organization",
+                            "name": "The Modern Barber"
+                        },
+                        "sameAs": [
+                            "https://instagram.com/davidrodriguez",
+                            "https://twitter.com/davidrodriguez"
+                        ]
+                    }
+                ]
+            }
+            </script>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="testimonials-slider">
+                <!-- Testimonials will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking CTA Section -->
+    <section id="book" class="cta-section">
+        <div class="container">
+            <h2>Ready for a Fresh Look?</h2>
+            <p>Book your appointment today and experience the difference</p>
+            <a href="#contact" class="btn btn-secondary btn-large">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <img src="assets/logo-light.png" alt="The Modern Barber Logo" class="footer-logo">
+                    <p>Providing premium grooming services with a modern touch since 2023.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-hours">
+                    <h3>Opening Hours</h3>
+                    <ul>
+                        <li>Monday - Friday: 9:00 AM - 7:00 PM</li>
+                        <li>Saturday: 9:00 AM - 5:00 PM</li>
+                        <li>Sunday: 10:00 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Barber St, City, Country</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@themodernbarber.com</p>
+                    </address>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 The Modern Barber. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
